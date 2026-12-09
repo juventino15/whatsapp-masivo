@@ -4,9 +4,14 @@ Herramienta web para enviar mensajes masivos de WhatsApp vía la **Meta Cloud AP
 
 ---
 
-## 🚀 Demo en vivo
+## Antes de usarlo
 
-Después de desplegar en Vercel/Netlify/GitHub Pages, tu URL estará aquí.
+- **No hay una dirección publicada registrada aquí.** Se usa en tu computadora (ver «Instalación local») o se publica como se explica abajo.
+- **El historial y las credenciales viven solo en el navegador donde los capturaste. No hay respaldo:** si borras los datos del navegador o cambias de equipo, se pierden.
+- **No lo uses en una computadora compartida:** el token queda guardado ahí.
+- **Haz primero una prueba con un solo contacto.** El código llama a la versión `v19.0` de la API de Meta (`src/WhatsAppMasivo.jsx`); si Meta la rechaza, hay que cambiar ese número por uno vigente.
+- Las tarifas de este documento y de la app son de 2025/2026. Confírmalas con Meta.
+- Escríbele solo a quien aceptó recibir mensajes: Meta puede bloquear el número.
 
 ---
 
@@ -225,17 +230,8 @@ También puedes conectar el repositorio de GitHub a Vercel desde [vercel.com](ht
 ## 🌐 Despliegue en GitHub Pages
 
 ```bash
-# 1. Instala gh-pages
-npm install --save-dev gh-pages
-
-# 2. En package.json agrega:
-"homepage": "https://TU_USUARIO.github.io/whatsapp-masivo",
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
-
-# 3. Deploy
+# package.json ya trae lo necesario (gh-pages y el comando deploy)
+npm install
 npm run deploy
 ```
 
